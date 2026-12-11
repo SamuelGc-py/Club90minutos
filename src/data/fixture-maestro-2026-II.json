@@ -1,5 +1,6 @@
 {
  "_fuente": "Maestro_Liga BetplayII (1).pdf, entregado por el usuario el 2026-10-01. Partidos pendientes del torneo (filas 191-216 del PDF venian vacias).",
+ "_fuente_final": "Programacion oficial DIMAYOR V65 publicada el 2026-12-10: Final Ida y Vuelta Liga BetPlay II-2026.",
  "_uso": "Leido por /api/admin/sincronizar-fixture. Horas convertidas de Colombia (UTC-5) a UTC.",
  "partidos": [
   {
@@ -858,6 +859,22 @@
    "visitante": "Once Caldas DAF",
    "fecha_utc": "2026-12-10T01:00:00Z",
    "con_hora": false
+  },
+  {
+   "numero": 215,
+   "jornada": 26,
+   "local": "Independiente Santa Fe",
+   "visitante": "Atlético Bucaramanga",
+   "fecha_utc": "2026-12-13T23:30:00Z",
+   "con_hora": true
+  },
+  {
+   "numero": 216,
+   "jornada": 27,
+   "local": "Atlético Bucaramanga",
+   "visitante": "Independiente Santa Fe",
+   "fecha_utc": "2026-12-17T00:30:00Z",
+   "con_hora": true
   }
  ]
 }
